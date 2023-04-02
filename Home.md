@@ -8,3 +8,7 @@
 * Install the npm dependencies `npm install`
 * Install react redux `npm install react-redux`
 
+
+Reference
+* https://react-redux.js.org/introduction/getting-started
+
