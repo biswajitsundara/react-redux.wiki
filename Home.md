@@ -6,6 +6,7 @@
 * Setup a react project `npm create vite@latest react-redux-project -- --template react`
 * Then change to the directory `cd react-redux-project`
 * Install the npm dependencies `npm install`
+* Install Redux `npm install redux`
 * Install react redux `npm install react-redux`
 
 
