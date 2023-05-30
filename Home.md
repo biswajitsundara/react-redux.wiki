@@ -13,3 +13,5 @@
 Reference
 * https://react-redux.js.org/introduction/getting-started
 
+npm i react-bootstrap bootstrap
+npm i react-router-dom
