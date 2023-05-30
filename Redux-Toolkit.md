@@ -27,8 +27,3 @@ Some key benefits are below
 ### 5. DevTools Extension Integration:
 * Redux Toolkit integrates with the Redux DevTools Extension which provides a powerful debugging tool 
 * for inspecting and time-traveling through the state changes in your application.
-
-
-***
-
-Some key differences between react & redux
