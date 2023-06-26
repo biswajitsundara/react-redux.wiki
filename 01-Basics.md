@@ -11,4 +11,5 @@ It consists of few libraries
 React Devtool helps to see the states.
 
 ## 3. React-redux
-It connects our app to redux
+* Redux can work with any JavaScript application not just react
+* This library connects our app to redux
