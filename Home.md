@@ -9,9 +9,10 @@
 * Install Redux `npm install redux`
 * Install react redux `npm install react-redux`
 
+## Additional Setup
+* If we want boot strap styling then install `npm i react-bootstrap bootstrap`
+* For routing demo we need react router `npm i react-router-dom`
 
 Reference
+* https://redux-toolkit.js.org/
 * https://react-redux.js.org/introduction/getting-started
-
-npm i react-bootstrap bootstrap
-npm i react-router-dom
