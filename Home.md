@@ -39,3 +39,4 @@ It internally consists of below libraries
 Reference
 * https://redux-toolkit.js.org/
 * https://react-redux.js.org/introduction/getting-started
+* SVG Icons from https://heroicons.com/
