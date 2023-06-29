@@ -52,3 +52,6 @@ export default cartSlice.reducer;
 ```
 * We will see in the console the `cartSlice` object that has a function named `reducer`
 * We will also see the function accepts two arguments - `state` & `action`
+
+### 4. Access Store Value
+* Create components/Navbar.jsx
