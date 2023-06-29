@@ -21,6 +21,20 @@ Redux is an open-source JavaScript library used to manage application state.
 * Go to [Chrome Webstore](https://chrome.google.com/webstore/category/extensions) in chrome browser
 * Search for `redux dev tools` extension and install it.
 * Install the extension with solar system like logo.
+* It helps to view/analyze the state changes.
+
+## 5. RTK Eco System
+
+#### Redux Toolkit Library (@reduxjs/toolkit)
+It internally consists of below libraries
+* redux (core library, state management)
+* immer (allows to mutate state)
+* redux-thunk (handles async actions)
+* reselect (simplifies reducer functions)
+
+#### React-redux (react-redux)
+* Redux can work with any JavaScript application not just react
+* This library connects our app to redux
 
 Reference
 * https://redux-toolkit.js.org/
